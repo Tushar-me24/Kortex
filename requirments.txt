@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain_groq
+dotenv
+ipykernel
+pydantic
+streamlit
+langgraph-checkpoint-sqlite
+langsmith
+langchain_community
+langchain_mcp_adapters
+langchain-community ddgs
